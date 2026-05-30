@@ -1,0 +1,17 @@
+# Python
+backend/venv/
+__pycache__/
+*.py[cod]
+.env
+
+# InsightFace wheel cache (installer)
+scripts/_wheel_cache/
+
+# Runtime data and models
+storage/
+models/
+logs/
+
+# Frontend
+frontend/dist/
+frontend/node_modules/
